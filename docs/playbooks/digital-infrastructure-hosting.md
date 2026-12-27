@@ -1,14 +1,28 @@
 # Digital infrastructure and hosting playbook
 
-**The platform is back online. Can the customer use the service and recover the records they expected?**
+**The website is back. Can the customer open an order?**
 
-A hosting provider may see a healthy platform while a customer still cannot complete an order. Use this exercise to agree who checks each part of recovery, when the clock stops and what the customer should hear.
+Imagine you work in customer support for a hosting company. At **09:38** the online shop loads again, but the customer still cannot open orders. Your team has promised an update at **10:00**.
+
+<fieldset class="sector-checklist">
+  <legend>Prepare a customer update</legend>
+  <label><input type="checkbox">Say what works again and which task still fails.</label>
+  <label><input type="checkbox">Ask the service team who will check that an order can be saved and opened.</label>
+  <label><input type="checkbox">Name the person who will send the 10:00 update, even if the problem continues.</label>
+  <label><input type="checkbox">Ask the customer to confirm when the task works. Record the time or mark it as unconfirmed.</label>
+</fieldset>
+
+**Example message at 09:38**
+
+“Your shop loads again, but you still can’t open orders. Our team is checking this and I’ll update you at 10:00.”
+
+The site does not save your ticks. To keep a record of this exercise, use rows **H07 and H09** in the worksheet.
 
 [Download the hosting worksheet (CSV)](../templates/digital-infrastructure-hosting-worksheet.csv) · [Browse all playbooks](README.md)
 
-Save a private spreadsheet copy for each exercise. Record both targets before the group sees the timeline. Use a separate row for each follow-up action.
+## Run the exercise with your team
 
-> **Exercise boundary.** Use a fictional customer and a simulated timeline. Keep real customer data, access details and live systems out of the discussion. A discussion can reveal a gap in the plan. Measuring actual recovery requires a separate authorised exercise in an isolated environment.
+Use a fictional shop and a made-up timeline. Keep real customer data, access details and live systems out of the discussion. Record the targets privately before sharing the timeline. To measure actual recovery, arrange a separate authorised test in an isolated environment.
 
 ## 1. Agree who owns each step
 
@@ -30,8 +44,8 @@ For example, the provider may restore the server while the customer restores the
 
 ## 2. Set two targets before the exercise
 
-- **Recovery time objective (RTO)** is the maximum time agreed for restoring the defined service. Decide which event starts the clock and what counts as success.
-- **Recovery point objective (RPO)** is the maximum acceptable data loss expressed in time. Compare the interruption time with the latest point through which all expected records are present and consistent. The last order alone may simply mark the start of a quiet period.
+- **How long can the customer wait?** Agree how much time may pass before the customer can save and open an order again. This limit is the recovery time objective (RTO). Decide when the clock starts and how the customer will confirm success.
+- **How many minutes of orders could the customer afford to lose?** This limit is the recovery point objective (RPO). Compare the expected orders with the recovered list. Find the latest time up to which every expected order is present and correct. The last order alone could simply mark the start of a quiet period.
 
 Use the same time zone throughout. Include time spent waiting for a supplier in the end-to-end timeline. Keep any contractual exclusions visible in a separate calculation.
 
@@ -47,12 +61,14 @@ In this managed plan, the customer must be able to save and retrieve a sample or
 | 10:00 | Support sends the promised update. Order retrieval is still unavailable. |
 | 10:13 | The customer representative saves and retrieves a new sample order. Comparison with the list confirms that all orders through 08:52 are present and consistent. The later pre-interruption orders are missing. |
 
-Ask support to draft a short update at 09:38. Ask the service owner which targets were met and what evidence supports the decision.
+Ask support to write the promised **10:00 update** using only what the team knows at that time. Then ask the service owner which targets were met and what evidence supports the decision.
 
 <details>
 <summary>Check the calculation and a sample customer update</summary>
 
-“The platform is responding again, but order retrieval is still unavailable. We will update you at 10:00.”
+**Sample 10:00 update**
+
+“We’ve checked again and you still can’t open orders. We’ll contact you as soon as we can confirm that you can save and open an order, and we’ll update you by 10:30 in any case.”
 
 Recovery took **73 minutes**, missing the time objective by **13 minutes**. The platform's 38-minute recovery is an intermediate milestone. The verified recovery point precedes the interruption by **8 minutes**, within the 15-minute allowance. Record each result separately.
 

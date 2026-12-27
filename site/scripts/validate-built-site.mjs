@@ -131,6 +131,10 @@ for (const slug of sectorPlaybooks) {
   const html = await readFile(routeToPath(route), "utf8");
   const article = html.match(/<article\b[^>]*>([\s\S]*?)<\/article>/)?.[1] || "";
   const worksheet = `/artifacts/docs/templates/${slug}-worksheet.csv`;
+  const checklist = article.match(/<fieldset class="sector-checklist">([\s\S]*?)<\/fieldset>/)?.[1] || "";
+  if (!checklist.includes("<legend>") || (checklist.match(/<label><input type="checkbox">[^<]+<\/label>/g) || []).length !== 4) {
+    errors.push(`${route} requires a titled checklist with four labelled actions`);
+  }
   if (!article.includes(`href="${worksheet}"`)) errors.push(`${route} is missing the matching worksheet link`);
   if (!article.includes("<details>") || !article.includes("<summary>")) errors.push(`${route} is missing the exercise debrief`);
 }

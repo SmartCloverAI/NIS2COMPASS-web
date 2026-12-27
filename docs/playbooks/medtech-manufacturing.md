@@ -1,14 +1,28 @@
 # MedTech manufacturing playbook
 
-**The document portal is offline. Can the next shift tell which work instruction is approved?**
+**Can the next shift tell which instructions to use?**
 
-A medical technology manufacturer may have a working production line and still be unable to verify the current instruction for a batch. Use this exercise to check how production, quality and the technology team make that decision together.
+Imagine you are handing over a shift at a medical device factory. The website that stores approved instructions is down. The printed labelling instructions say **version B**. The approval list says **version C** applies to this batch.
+
+<fieldset class="sector-checklist">
+  <legend>Write a handover note</legend>
+  <label><input type="checkbox">Name the affected task and the two versions you found.</label>
+  <label><input type="checkbox">Ask the person who manages approved documents to check the version. Use the staff directory to reach them.</label>
+  <label><input type="checkbox">Ask the quality team who can decide whether labelling may continue.</label>
+  <label><input type="checkbox">Tell the next shift what is still uncertain and who will follow up.</label>
+</fieldset>
+
+**Example handover**
+
+“The printed labelling instructions say B and the approval list says C. I called document control to check. The quality lead will decide whether we can continue. I’ll update the next shift when we have that decision.”
+
+The site does not save your ticks. To keep a record of this exercise, use rows **M03, M04 and M07** in the worksheet.
 
 [Download the MedTech worksheet (CSV)](../templates/medtech-manufacturing-worksheet.csv) · [Browse all playbooks](README.md)
 
-Open the worksheet in a spreadsheet and save one copy per exercise. Record the observed result and a reference to the source for each check. Keep completed worksheets private.
+## Run the exercise with your team
 
-> **Exercise boundary.** Work through a fictional batch on paper. Keep live equipment, real batch records and patient information out of the exercise. Your quality management system determines who may hold or release real work.
+Use a fictional batch and sample records. Keep real equipment, batch records and patient information out of the exercise. Follow your organisation’s quality procedures for any decision about real work. Save completed worksheets privately.
 
 ## 1. Follow one instruction from approval to use
 
@@ -24,18 +38,18 @@ Ask the team to trace the last approved change. Start with the approval record a
 | Technology lead | Who may change the document, and how would an unexpected change come to light? | Access review and change history |
 | Supplier manager | If the portal fails, how do we confirm the outage and request assistance? | Agreed support route and recovery responsibilities |
 
-If nobody can identify the authoritative record, log that gap in the [risk register](../templates/risk-register-template.csv) before the exercise. A recent file date alone cannot establish approval.
+If nobody can show which record confirms approval, record the problem in the [risk register](../templates/risk-register-template.csv). A recent file date alone cannot establish approval.
 
-Check whether supplier support access still has a named sponsor and an expiry date. If access persists beyond an agreed support window, route it to the access owner for review. Keep a dated decision alongside the change history.
+Check who approved the supplier’s access and when it should end. If the supplier still has access after that date, ask the person responsible to review it. Keep a dated record of the decision.
 
 ## 2. Run a shift handover
 
-Give the participants the following **fictional scenario**. At the start of the shift, the portal is unavailable. The approved register lists revision C as effective for the sample batch. The folder at the workstation contains revision B. A message arrives offering a replacement copy.
+Read the labelling scenario above to the group. Now introduce a new message offering a replacement copy of the instructions.
 
 1. Ask the shift lead to explain which task is affected, what they would tell the next shift and who must decide whether work can proceed.
 2. Ask document control to show how it would verify the revision through an approved alternative source. Have the team explain how it would verify the message independently using a known contact.
 3. Ask the quality reviewer to record the decision and what evidence would change it. If the discrepancy remains unresolved, follow the existing escalation procedure.
-4. Announce that the portal is available again. Give the team three sample entries from the outage. Two have matching approvals and one has none. Ask who reconciles the entries and how the outstanding exception reaches quality.
+4. Announce that the website is back online. Give the team three sample entries from the outage. Two have matching approvals and one has none. Who checks the entries and reports the missing approval to the quality team?
 
 <details>
 <summary>Compare your decision with a worked example</summary>
@@ -49,7 +63,7 @@ The document owner adds the fallback folder to the revision checklist and assign
 ## 3. Decide what the exercise demonstrated
 
 - **Revision check.** Start the clock when the facilitator announces the outage. Stop when document control shows which approved revision applies to the batch. If the team cannot verify it, record “unverified” and the time spent.
-- **Reconciliation.** Count entries with a matching approval out of all sample entries. Record unresolved exceptions separately.
+- **Missing approvals.** Count how many sample entries have a matching approval. List the entries still waiting for a decision.
 - **Decision quality.** Did the shift lead escalate the discrepancy and inform the next shift? A team can make the right decision to stop even when it cannot retrieve the required evidence.
 
 For each gap, name the person responsible, set a due date and state what a reviewer should observe on a repeat check. Repeat after a change to the portal, supplier or fallback process. If there is a real incident or possible product impact, involve the responsible security and quality teams through established procedures.
