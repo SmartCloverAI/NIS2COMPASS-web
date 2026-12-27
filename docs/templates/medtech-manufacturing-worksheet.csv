@@ -1,0 +1,12 @@
+Check ID,Stage,Suggested lead,Question or task,Observed result,Evidence reference,Action required,Action owner,Due date,Reviewer decision,Review date
+M01,Scope,Shift lead,"Record the exercise date, fictional batch and step, shift and facilitator.",,,,,,,
+M02,Source,Document control,"Record the applicable revision, effective date and reference to the approval.",,,,,,,
+M03,Fallback,Shift lead,Compare the controlled fallback copy against the applicable revision. Record discrepancies.,,,,,,,
+M04,Authority,Quality,"Who can place the step on hold, approve resumption or act as deputy? Record the procedure reference.",,,,,,,
+M05,Access,Technology lead,Identify who may change an instruction and how unauthorised changes would be detected.,,,,,,,
+M06,Supplier,Supplier manager,"Record who verifies the outage, obtains help and verifies a proposed replacement independently.",,,,,,,
+M07,Handover,Shift lead,"Record affected work, the decision and what the next shift needs to know.",,,,,,,
+M08,Timing,Document control,"Record time of outage announcement, revision confirmation and elapsed minutes. Mark unverified if unresolved.",,,,,,,
+M09,Reconciliation,Quality,Count matched approvals and total sample entries. Record unresolved exceptions separately.,,,,,,,
+M10,Disposition,Quality,Which exceptions remain open? Identify the responsible role and evidence needed to resolve each one.,,,,,,,
+M11,Repeat check,Reviewer,"Record the change made, repeat exercise date, observed result and closure decision for each gap.",,,,,,,

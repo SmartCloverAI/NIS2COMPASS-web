@@ -1,0 +1,13 @@
+Check ID,Stage,Suggested lead,Question or task,Observed result,Evidence reference,Action required,Action owner,Due date,Reviewer decision,Review date
+H01,Scope,Service owner,"Record the date, fictional service plan, customer task and time zone. Label the exercise simulated or measured.",,,,,,,
+H02,Ownership,Service owner,"Record provider, customer and supplier duties, including who acts, accepts the result and substitutes.",,,,,,,
+H03,Authority,Support lead,Who can request and approve a restore? How would you verify their authority?,,,,,,,
+H04,Coverage,On-call engineer,"Which data, settings and dependencies are included or excluded from recovery?",,,,,,,
+H05,Objectives,Service owner,Record the time and data loss targets in minutes. Define the start event and success test.,,,,,,,
+H06,Escalation,On-call engineer,Record the interruption time and alert acknowledgement. Include supplier handover and delay.,,,,,,,
+H07,Communication,Support lead,"Record the partial recovery message, promised update time and actual follow-up time.",,,,,,,
+H08,Platform,On-call engineer,Record platform availability time and the checks still outstanding.,,,,,,,
+H09,Recovery time,Customer representative,Record first successful task time and elapsed minutes from interruption. Compare with the time target.,,,,,,,
+H10,Recovery point,Data owner,Verify the latest consistent point against expected sample records. Record the gap in minutes and compare with the loss target.,,,,,,,
+H11,Decision,Service owner,"Record each objective separately. Explain any unverified result, delay or missed target.",,,,,,,
+H12,Repeat check,Reviewer,"Record corrective action, comparable repeat check date, observed result and closure decision.",,,,,,,

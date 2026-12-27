@@ -5,6 +5,7 @@ import { getArtifactLinks, getDocsNav } from "../lib/docs.mjs";
 const { title, description = "NIS2COMPASS public documentation.", currentSlug = "index", canonical } = Astro.props;
 const navGroups = getDocsNav();
 const artifactLinks = getArtifactLinks();
+const isSectorPlaybook = ["playbooks/medtech-manufacturing", "playbooks/digital-infrastructure-hosting"].includes(currentSlug);
 const publicPositionSlugs = new Set([
   "evidence-graph",
   "evidence-graph/reading-the-graph",
@@ -74,7 +75,7 @@ const publicPositionSlugs = new Set([
         </ul>
       </div>
     </aside>
-    <article class:list={["docs-content", { "module-overview-doc": currentSlug === "cybersynchrony-alignment", "public-position-doc": publicPositionSlugs.has(currentSlug), "learning-doc": currentSlug.startsWith("phishing-awareness") || currentSlug.startsWith("phishing-training"), "evidence-graph-doc": currentSlug.startsWith("evidence-graph") }]}>
+    <article class:list={["docs-content", { "module-overview-doc": currentSlug === "cybersynchrony-alignment", "public-position-doc": publicPositionSlugs.has(currentSlug), "learning-doc": isSectorPlaybook || currentSlug.startsWith("phishing-awareness") || currentSlug.startsWith("phishing-training"), "evidence-graph-doc": currentSlug.startsWith("evidence-graph") }]}>
       <slot />
     </article>
   </div>

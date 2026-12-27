@@ -23,13 +23,12 @@ for (const item of news.items) {
 }
 
 const learningFiles = [];
-for (const directory of ["docs/phishing-awareness", "docs/evidence-graph"]) {
+for (const directory of ["docs/phishing-awareness", "docs/evidence-graph", "docs/playbooks"]) {
   const learningRoot = resolve(repoRoot, directory);
   learningFiles.push(...(await readdir(learningRoot))
     .filter((name) => name.endsWith(".md") && name !== "_TODO.md")
     .map((name) => resolve(learningRoot, name)));
 }
-learningFiles.push(resolve(repoRoot, "docs/playbooks/awareness-and-phishing-metrics-guide.md"));
 for (const path of learningFiles) {
   const tokens = marked.lexer(await readFile(path, "utf8"));
   marked.walkTokens(tokens, (token) => {

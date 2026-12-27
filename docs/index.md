@@ -24,7 +24,7 @@ Copyright: AI STM Learning SRL and SmartClover SRL as the NIS2COMPASS consortium
 ## Reusable Material
 
 - [Taxonomy](taxonomy/README.md)
-- [Playbooks](playbooks/README.md)
+- [Playbooks](playbooks/README.md), including exercises for [MedTech manufacturing](playbooks/medtech-manufacturing.md) and [digital infrastructure and hosting](playbooks/digital-infrastructure-hosting.md)
 - [Templates](templates/README.md)
 - [Schemas](schemas/README.md)
 - [Synthetic examples](examples/README.md)
