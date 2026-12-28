@@ -11,6 +11,7 @@ const news = JSON.parse(await readFile(resolve(siteRoot, "../docs/news.json"), "
 const errors = [];
 errors.push(...await getPublicationConfigErrors(siteRoot, config));
 const builtTextExtensions = new Set([".css", ".csv", ".html", ".js", ".json", ".jsonl", ".md", ".mjs", ".svg", ".txt", ".xml", ".yaml", ".yml"]);
+const sectorPlaybooks = ["medtech-manufacturing", "digital-infrastructure-hosting"];
 const requiredRoutes = [
   "/",
   "/news/",
@@ -19,6 +20,8 @@ const requiredRoutes = [
   "/tools/",
   "/resources/",
   "/docs/",
+  "/docs/playbooks/",
+  ...sectorPlaybooks.map((slug) => `/docs/playbooks/${slug}/`),
   "/docs/progress/",
   "/docs/progress/2026-06-month-1/",
   "/docs/progress/2026-10-project-update/",
@@ -120,6 +123,20 @@ for (const path of htmlFiles) {
       errors.push(`${relative(distRoot, path)} has a broken internal ${attribute} asset link: ${reference}`);
     }
   }
+}
+
+for (const slug of sectorPlaybooks) {
+  const route = `/docs/playbooks/${slug}/`;
+  if (!(await exists(routeToPath(route)))) continue;
+  const html = await readFile(routeToPath(route), "utf8");
+  const article = html.match(/<article\b[^>]*>([\s\S]*?)<\/article>/)?.[1] || "";
+  const worksheet = `/artifacts/docs/templates/${slug}-worksheet.csv`;
+  const checklist = article.match(/<fieldset class="sector-checklist">([\s\S]*?)<\/fieldset>/)?.[1] || "";
+  if (!checklist.includes("<legend>") || (checklist.match(/<label><input type="checkbox">[^<]+<\/label>/g) || []).length !== 4) {
+    errors.push(`${route} requires a titled checklist with four labelled actions`);
+  }
+  if (!article.includes(`href="${worksheet}"`)) errors.push(`${route} is missing the matching worksheet link`);
+  if (!article.includes("<details>") || !article.includes("<summary>")) errors.push(`${route} is missing the exercise debrief`);
 }
 
 const runtimeConfigPath = resolve(distRoot, "runtime-config.js");

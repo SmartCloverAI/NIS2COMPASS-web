@@ -851,6 +851,49 @@ h3 {
   color: #493d20;
 }
 
+.sector-checklist {
+  min-inline-size: 0;
+  margin: 1.25rem 0 1rem;
+  padding: 0.4rem 1rem 0.65rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--soft);
+}
+
+.sector-checklist legend {
+  max-width: 100%;
+  padding: 0 0.35rem;
+  color: var(--green-dark);
+  font-weight: 700;
+}
+
+.sector-checklist label {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 0.75rem;
+  align-items: start;
+  min-height: 44px;
+  padding: 0.65rem 0;
+  cursor: pointer;
+  line-height: 1.5;
+}
+
+.sector-checklist label + label {
+  border-top: 1px solid var(--line);
+}
+
+.sector-checklist input {
+  width: 1.2rem;
+  height: 1.2rem;
+  margin: 0.15rem 0 0;
+  accent-color: var(--green-dark);
+}
+
+.sector-checklist input:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 3px;
+}
+
 .learning-doc .rendered-doc details {
   margin: 1.5rem 0 2rem;
   padding: 0.9rem 0;

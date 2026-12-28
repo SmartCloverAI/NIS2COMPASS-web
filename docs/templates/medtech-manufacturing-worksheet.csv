@@ -1,0 +1,12 @@
+Check ID,Stage,Suggested lead,Question or task,Observed result,Evidence reference,Action required,Action owner,Due date,Reviewer decision,Review date
+M01,Scope,Shift lead,"Record the exercise date, fictional batch and step, shift and facilitator.",,,,,,,
+M02,Approved version,Document control,Which version applies to the batch? When did it take effect and where is the approval recorded?,,,,,,,
+M03,Printed copy,Shift lead,Which version is on paper? Which one does the approval list show? Record any difference.,,,,,,,
+M04,Decision,Quality,Who can pause the task or allow it to resume? Who can stand in for them?,,,,,,,
+M05,Access,Technology lead,Identify who may change an instruction and how unauthorised changes would be detected.,,,,,,,
+M06,Supplier,Supplier manager,"Record who verifies the outage, obtains help and verifies a proposed replacement independently.",,,,,,,
+M07,Handover,Shift lead,"Write the note to the next shift. Include what is uncertain, whom you contacted and who will follow up.",,,,,,,
+M08,Time to check,Document control,When did the outage start in the exercise? When did you confirm the correct version? Record minutes taken or mark it unverified.,,,,,,,
+M09,Missing approvals,Quality,How many entries had approval out of the total checked? List any missing approvals.,,,,,,,
+M10,Open questions,Quality,What is still unresolved? Who will follow up and what record will show that it was resolved?,,,,,,,
+M11,Repeat check,Reviewer,"Record the change made, repeat exercise date, observed result and closure decision for each gap.",,,,,,,

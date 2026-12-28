@@ -94,6 +94,8 @@ const navGroups = [
     title: "Playbooks",
     items: [
       ["playbooks", "Playbooks Overview"],
+      ["playbooks/medtech-manufacturing", "MedTech Manufacturing"],
+      ["playbooks/digital-infrastructure-hosting", "Digital Infrastructure and Hosting"],
       ["playbooks/nis2-readiness-starter-guide", "NIS2 Readiness Starter Guide"],
       ["playbooks/evidence-pack-playbook", "Evidence Pack Playbook"],
       ["playbooks/monitoring-evidence-playbook", "Monitoring Evidence Playbook"],
